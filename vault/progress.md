@@ -17,6 +17,8 @@ Current state of the portfolio build. Update at the end of every session.
 - [x] Fish moves freely between two vertical limits (30%/66% of the screen) and only scrolls the page at a limit; smoother main fish (no white eye); longer whale belly
 - [x] pnpm build, typecheck and test all pass
 
+- [x] Project 1 = Lumahire (18 screenshots, live link) in site.ts
+
 ## In progress
 - (none)
 -

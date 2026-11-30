@@ -42,15 +42,25 @@ function Gallery({ shots, title }: { shots: NonNullable<Project["gallery"]>; tit
   const btn = "absolute top-1/2 grid size-11 -translate-y-1/2 place-items-center border border-teal/40 bg-reef/80 text-teal active:scale-[0.97]";
   return (
     <figure className="flex flex-col gap-3">
-      <div className="relative flex h-[clamp(14rem,56vh,32rem)] items-center justify-center overflow-hidden border border-teal/20 bg-depth-3 p-3 sm:p-4">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
+      <div className="relative flex h-[var(--shot-h)] items-center justify-center overflow-hidden border border-teal/20 bg-depth-3 p-3 sm:p-4 [--shot-h:clamp(15rem,60vh,38rem)]">
+        {/* the frame fits the picture; the pointer's spot in it is the zoom origin, so the zoom follows the cursor */}
+        <div
           key={shot.src}
-          src={shot.src}
-          alt={`${title}: ${shot.caption}`}
-          style={{ "--from": dir > 0 ? "2.5rem" : "-2.5rem" } as React.CSSProperties}
-          className="shot-in max-h-full max-w-full border border-teal/20 object-contain"
-        />
+          style={{ "--from": dir > 0 ? "2.5rem" : "-2.5rem", "--x": "50%", "--y": "50%" } as React.CSSProperties}
+          onPointerMove={(e) => {
+            const r = e.currentTarget.getBoundingClientRect();
+            e.currentTarget.style.setProperty("--x", `${((e.clientX - r.left) / r.width) * 100}%`);
+            e.currentTarget.style.setProperty("--y", `${((e.clientY - r.top) / r.height) * 100}%`);
+          }}
+          className="shot-in shot-zoom flex max-h-full max-w-full overflow-hidden border border-teal/20"
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={shot.src}
+            alt={`${title}: ${shot.caption}`}
+            className="block h-auto max-h-[calc(var(--shot-h)-2.5rem)] w-auto max-w-full"
+          />
+        </div>
         <button type="button" aria-label="Previous screenshot" onClick={() => go(-1)} className={`${btn} left-2`}>‹</button>
         <button type="button" aria-label="Next screenshot" onClick={() => go(1)} className={`${btn} right-2`}>›</button>
       </div>
@@ -145,7 +155,7 @@ export function ProjectViewer({ projects }: { projects: Project[] }) {
         }}
         onClick={(e) => e.target === e.currentTarget && setOpen(null)}
         aria-labelledby="project-title"
-        className="project m-auto max-h-[92vh] w-[min(92vw,52rem)] overflow-y-auto border border-teal/30 bg-reef p-0 text-foam"
+        className="project m-auto max-h-[92vh] w-[min(94vw,62rem)] overflow-y-auto border border-teal/30 bg-reef p-0 text-foam"
       >
         {p && (
           <div className="project-body flex flex-col gap-4 p-6">

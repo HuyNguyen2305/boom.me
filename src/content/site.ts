@@ -147,10 +147,22 @@ export const projects: Project[] = [
     ],
   },
   {
-    title: "Project three",
-    description: "One line about what it does and who it is for.",
-    details: "Placeholder write-up. Explain the problem, your role and what you shipped.",
-    highlights: ["What you built", "A measurable result", "Something you learned"],
-    tech: ["TypeScript", "Playwright"],
+    title: "REManagement: project workspace for a design team",
+    description: "A Basecamp-style project management app built for a small lighting-design company: files, to-dos, messages, calendar, chat and more in one workspace per project.",
+    details:
+      "REManagement gives a five-person lighting-design company one place to run its projects. Each project is a blank workspace where members switch on the tools they need: Files with folders, versions and previews, To-dos, a Message board, a Calendar, group Chat, a Card Table, Docs, automatic Check-ins and a Roadmap with OKRs, status and a Gantt timeline linked to the other tools. Search ignores accents so Vietnamese names and text just work. Every change writes to a shared activity feed, deleted items wait in a 30-day trash, and an Admin invites people with a one-use link. I designed and built all of it myself and deployed it on Render with Supabase for the database, sign-in and file storage.",
+    highlights: [
+      "Sole engineer: design, backend, frontend, tests and deployment",
+      "Customisable projects: members turn tools on and off, and a project can hold several tools of one kind",
+      "Files uploaded straight from the browser to storage with signed links, plus folders, trash and Google Drive links",
+      "Roadmap tool with OKRs, task status and a Gantt timeline linked to to-dos, cards and events",
+      "Vietnamese-ready: diacritic fonts and accent-insensitive search",
+      "Membership checks on every action and an activity feed row for every change",
+      "Deployed on Render with scheduled jobs for email pings and the 30-day trash sweep",
+    ],
+    tech: ["Next.js", "React", "TypeScript", "Supabase", "Postgres", "Drizzle", "Tailwind", "Playwright", "Render"],
+    repo: "https://github.com/HuyNguyen2305/REManagement",
+    live: "https://remanagement.onrender.com",
+    // Screenshots: add `image` and `gallery` entries here once the files are in public/work/remanagement/.
   },
 ];

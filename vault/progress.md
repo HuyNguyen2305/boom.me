@@ -18,6 +18,7 @@ Current state of the portfolio build. Update at the end of every session.
 - [x] pnpm build, typecheck and test all pass
 
 - [x] Project 1 = Lumahire (18 screenshots, live link) in site.ts
+- [x] Project 3 = REManagement in site.ts (live + repo links; screenshots to add later in public/work/remanagement/)
 
 ## In progress
 - (none)

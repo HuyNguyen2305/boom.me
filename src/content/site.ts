@@ -26,6 +26,8 @@ export const skills: SkillGroup[] = [
     name: "Frontend",
     items: [
       { name: "React", icon: "react" },
+      { name: "Vite", icon: "Vite" },
+      { name: "Playwright", icon: "Playwrite" },
       { name: "Next.js", icon: "nextjs" },
       { name: "Tailwind CSS", icon: "tailwindcss" },
       { name: "HTML5", icon: "html5" },
@@ -37,6 +39,8 @@ export const skills: SkillGroup[] = [
     items: [
       { name: "Node.js", icon: "nodejs" },
       { name: "Express", icon: "expressjs" },
+      { name: "Fastify", icon: "Fastify" },
+      { name: "Django", icon: "Django" },
       { name: "Supabase", icon: "supabase" },
     ],
   },

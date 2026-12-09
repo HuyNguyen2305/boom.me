@@ -27,7 +27,6 @@ export const skills: SkillGroup[] = [
     items: [
       { name: "React", icon: "react" },
       { name: "Vite", icon: "Vite" },
-      { name: "Playwright", icon: "Playwrite" },
       { name: "Next.js", icon: "nextjs" },
       { name: "Tailwind CSS", icon: "tailwindcss" },
       { name: "HTML5", icon: "html5" },
@@ -164,7 +163,7 @@ export const projects: Project[] = [
       "Membership checks on every action and an activity feed row for every change",
       "Deployed on Render with scheduled jobs for email pings and the 30-day trash sweep",
     ],
-    tech: ["Next.js", "React", "TypeScript", "Supabase", "Postgres", "Drizzle", "Tailwind", "Playwright", "Render"],
+    tech: ["Next.js", "React", "TypeScript", "Supabase", "Postgres", "Drizzle", "Tailwind", "Render"],
     repo: "https://github.com/HuyNguyen2305/REManagement",
     live: "https://remanagement.onrender.com",
     // Screenshots: add `image` and `gallery` entries here once the files are in public/work/remanagement/.

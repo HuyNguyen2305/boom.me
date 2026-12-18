@@ -166,6 +166,13 @@ export const projects: Project[] = [
     tech: ["Next.js", "React", "TypeScript", "Supabase", "Postgres", "Drizzle", "Tailwind", "Render"],
     repo: "https://github.com/HuyNguyen2305/REManagement",
     live: "https://remanagement.onrender.com",
-    // Screenshots: add `image` and `gallery` entries here once the files are in public/work/remanagement/.
+    image: "/work/remanagement/remprojectpage.png",
+    gallery: [
+      { src: "/work/remanagement/remhomepage.png", caption: "Home: every project as a card, with members and a recent activity feed." },
+      { src: "/work/remanagement/remprojectpage.png", caption: "Project page: message board, to-dos, files, calendar, chat and card table in one workspace." },
+      { src: "/work/remanagement/remcardtablepage.png", caption: "Card table: a kanban board from Triage to Done." },
+      { src: "/work/remanagement/remmytaskpage.png", caption: "My Tasks: every to-do assigned to you, grouped by project." },
+      { src: "/work/remanagement/remmyactivitypage.png", caption: "My Activity: a timeline of every change, by person and time." },
+    ],
   },
 ];

@@ -175,4 +175,30 @@ export const projects: Project[] = [
       { src: "/work/remanagement/remmyactivitypage.png", caption: "My Activity: a timeline of every change, by person and time." },
     ],
   },
+  {
+    title: "Đồ Lành: marketplace for nearly new furniture",
+    description: "An open source marketplace where people in Vietnam sell nearly new furniture and appliances to each other, with each item's purchase and warranty history on show.",
+    details:
+      "Đồ Lành means \"goods in good condition\". Every item carries its own record: when it was bought, what it cost new, how much warranty is left and any flaws. Buyers browse, search and save items without an account, then sign in to message the seller and reserve a pickup time. The exact address, phone numbers and papers stay private until the seller accepts. They pay in person, and when both confirm the handover, the item and its papers move to the new owner. A Go API with PostgreSQL holds the business rules, and a Next.js website uses types generated from that API. It runs on a local machine for now, with stand-ins for sign-in codes and seller identity checks. The project is open source: pull the code from GitHub, run it yourself and change it however you like.",
+    highlights: [
+      "Sole engineer: design, Go API, database, website and tests",
+      "Item records with a warranty bar: time used against warranty left, on every card",
+      "Reservations: many buyers can ask, but the database allows only one accepted hold per item",
+      "Private by default: location data stripped from photos, and papers shown only to the accepted buyer",
+      "Chat window on every page, plus notifications, blocking and reporting",
+      "Admin pages for reports, disputed handovers and suspended accounts",
+      "Unit, integration and browser tests against a real PostgreSQL database",
+    ],
+    tech: ["Go", "PostgreSQL", "Next.js", "React", "TypeScript", "OpenAPI", "Docker"],
+    repo: "https://github.com/HuyNguyen2305/DoLanh",
+    image: "/work/dolanh/homepage.webp",
+    gallery: [
+      { src: "/work/dolanh/homepage.webp", caption: "Home: new items with price, original price and warranty left." },
+      { src: "/work/dolanh/itempage.webp", caption: "Item page: the purchase and warranty record, flaws, papers and a verified seller." },
+      { src: "/work/dolanh/saveditems.webp", caption: "Saved items: a list kept on the device, no account needed." },
+      { src: "/work/dolanh/additem.webp", caption: "Add an item: photos, purchase details, warranty and insurance." },
+      { src: "/work/dolanh/profile.webp", caption: "Account: seller verification, items, reservations, messages and admin." },
+      { src: "/work/dolanh/footer.webp", caption: "How it works: check the record, reserve a pickup, inspect before paying." },
+    ],
+  },
 ];

@@ -19,6 +19,7 @@ Current state of the portfolio build. Update at the end of every session.
 
 - [x] Project 1 = Lumahire (18 screenshots, live link) in site.ts
 - [x] Project 3 = REManagement in site.ts (live + repo links; screenshots to add later in public/work/remanagement/)
+- [x] Project 4 = Đồ Lành in site.ts (repo link only, not deployed; WebP screenshots in public/work/dolanh/)
 
 ## In progress
 - (none)

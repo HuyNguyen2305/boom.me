@@ -14,3 +14,12 @@ test("no horizontal scroll", async ({ page }) => {
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
   expect(overflow).toBe(false);
 });
+
+test("every project card is the same size", async ({ page }) => {
+  await page.goto("/");
+  const sizes = await page.locator("[data-project]").evaluateAll((els) =>
+    els.map((el) => `${Math.round(el.getBoundingClientRect().width)}x${Math.round(el.getBoundingClientRect().height)}`),
+  );
+  expect(sizes.length).toBeGreaterThan(1);
+  expect(new Set(sizes).size).toBe(1);
+});

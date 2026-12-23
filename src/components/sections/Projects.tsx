@@ -19,14 +19,16 @@ function Card({ p, i }: { p: Item; i: number }) {
         // eslint-disable-next-line @next/next/no-img-element
         <img src={p.image} alt={`${p.title} screenshot`} className="aspect-[2/1] w-full object-cover object-top" />
       )}
-      <h3 className="font-display text-base font-bold">
+      {/* title, description and tags each keep a fixed height, so every card is the same size */}
+      <h3 className="h-[2lh] font-display text-base font-bold">
         {/* the stretched ::after makes the whole card the click target */}
         <button type="button" data-open-project={i} className="text-left after:absolute after:inset-0">
-          {p.title}
+          <span className="line-clamp-2">{p.title}</span>
         </button>
       </h3>
-      <p className="line-clamp-2 text-xs text-mist">{p.description}</p>
-      <ul className="flex flex-wrap gap-1.5">
+      <p className="line-clamp-2 h-[2lh] text-xs text-mist">{p.description}</p>
+      {/* two rows of tags; the project window lists them all */}
+      <ul className="flex h-14 flex-wrap content-start gap-1.5 overflow-hidden">
         {p.tech.map((t) => <li key={t}><Chip>{t}</Chip></li>)}
       </ul>
       <span
